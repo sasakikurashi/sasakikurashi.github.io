@@ -64,7 +64,7 @@ a { color: var(--accent-deep); }
 .item-card .price .cond { font-size: 0.8rem; font-weight: 400; color: var(--ink-soft); }
 .item-card .rating { color: var(--gold); font-weight: 700; margin: 0 0 8px; }
 .item-card .desc { margin: 0 0 14px; }
-.btn {
+/* BFページ：商品カード2列グリッド */ .items-grid {   display: grid;   grid-template-columns: 1fr 1fr;   gap: 12px; } .items-grid .item-card { margin-bottom: 0; padding: 12px; } .items-grid .item-card .thumb { max-height: 130px; margin-bottom: 8px; } .items-grid .item-card h3 { font-size: 0.92rem; } .items-grid .item-card .price { font-size: 1.05rem; } .items-grid .item-card .rating { font-size: 0.85rem; margin-bottom: 6px; } .items-grid .item-card .desc { font-size: 0.85rem; margin-bottom: 10px; } .items-grid .btn { padding: 10px 8px; font-size: 0.9rem; }  .btn {
   display: block; text-align: center; text-decoration: none; font-weight: 700;
   border-radius: 999px; padding: 14px 20px; margin-top: 10px; transition: opacity 0.15s ease;
 }
